@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>First 15 Guide — LPU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/map.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-screen="home" aria-label="First 15 Guide home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-name">first<span>15</span></span>
+      </a>
+      <button class="campus-pill" type="button" aria-label="Campus selected: LPU">
+        <span class="status-dot"></span> LPU campus <span class="chevron">⌄</span>
+      </button>
+      <button class="profile-button" type="button" aria-label="Student profile">A</button>
+    </header>
+
+    <main>
+      <section class="screen active" id="home-screen" aria-labelledby="home-title"></section>
+      <section class="screen" id="find-screen" aria-labelledby="find-title"></section>
+      <section class="screen" id="plan-screen" aria-labelledby="plan-title"></section>
+      <section class="screen" id="help-screen" aria-labelledby="help-title"></section>
+      <section class="screen" id="lost-screen" aria-labelledby="lost-title"></section>
+      <section class="screen" id="task-screen" aria-labelledby="task-title"></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" type="button" data-screen="home">
+        <span class="nav-icon" aria-hidden="true">⌂</span><span>Home</span>
+      </button>
+      <button class="nav-item" type="button" data-screen="find">
+        <span class="nav-icon nav-search" aria-hidden="true"></span><span>Find a place</span>
+      </button>
+      <button class="nav-item" type="button" data-screen="plan">
+        <span class="nav-icon nav-calendar" aria-hidden="true"></span><span>My 15 days</span>
+      </button>
+      <button class="nav-item" type="button" data-screen="help">
+        <span class="nav-icon nav-help" aria-hidden="true">?</span><span>Get help</span>
+      </button>
+    </nav>
+  </div>
+</body>
+</html>
